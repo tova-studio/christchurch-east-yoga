@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-06T23:14:47.271Z",
+  "slug": "chchyoga-squarespace",
+  "name": "Christchurch East Yoga",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+64274750090",
+    "email": "colleena206@gmail.com",
+    "address": "36 Bowhill Rd, Christchurch",
+    "hours": [
+      ", , , , , , "
+    ]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/292853180883528"
+  },
+  "about": {
+    "overview": "Beginners: No experience needed. Structured beginners yoga classes to build strong foundation in Iyengar Yoga.",
+    "tagline": "Christchurch East Yoga"
+  },
+  "before": {
+    "url": "http://www.chchyoga.squarespace.com/",
+    "domain": "chchyoga.squarespace.com",
+    "finalUrl": "http://chchyoga.squarespace.com/",
+    "title": "Christchurch East Yoga",
+    "pages": 18,
+    "score": 44,
+    "assessedAt": "2026-12-06T11:06:50.312Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://chchyoga.squarespace.com/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/christchurch-east-yoga/",
+    "repoUrl": "https://github.com/tova-studio/christchurch-east-yoga",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-06T23:14:47.271Z"
+  }
+}
